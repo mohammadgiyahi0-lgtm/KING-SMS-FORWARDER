@@ -1,0 +1,4 @@
+requests>=2.31
+pyserial>=3.5
+pystray>=0.19      # اختیاری: آیکون Tray
+Pillow>=10.0       # اختیاری: برای آیکون Tray

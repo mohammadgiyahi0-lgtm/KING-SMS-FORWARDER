@@ -69,7 +69,7 @@ class MainActivity : AppCompatActivity() {
                 Prefs.setDeviceName(this, name.text.toString())
                 ActivationLogic.parseConnectCode(cc)?.let { offerPair(it) } ?: toast(s("pair_err_code"))
             } else pair(url.text.toString(), cc, name.text.toString())
-        }
+        })
         root.addView(ui.btn(s("scan_btn")) {
             scanLauncher.launch(com.journeyapps.barcodescanner.ScanOptions().setPrompt(s("scan_prompt")).setBeepEnabled(false).setOrientationLocked(false))
         })
